@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Kahli Mohamed Nour</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Engineering+student+at+INSAT+%F0%9F%87%B9%F0%9F%87%B3;Python+%E2%80%A2+Flutter+%E2%80%A2+Embedded;I+build+small+tools+that+solve+real+problems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Engineering+student+at+INSAT+%F0%9F%87%B9%F0%9F%87%B3;Python+%E2%80%A2+Kotlin+%E2%80%A2+Android;I+build+small+tools+that+solve+real+problems" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -15,7 +15,8 @@
 
 - 🎓 Engineering student at **INSAT**, Tunisia 🇹🇳
 - 🔭 Building tools around **Python**, **mobile apps** and **hardware**
-- 🛠️ Currently working on a **file-to-Markdown converter** (web, desktop, Telegram bot and Android)
+- 🛠️ Building a family of **file-to-Markdown converters** (web app, Telegram bot, Windows app and a native Android app)
+- 🎵 Automating my music library with Python scripts
 - 🐧 Daily Linux user, always tinkering with my setup
 - 📫 Reach me on [LinkedIn](https://linkedin.com/in/kahli-mohamed-nour)
 
@@ -23,6 +24,8 @@
 
 <p align="left">
   <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="42" height="42" /></a>
+  <a href="https://kotlinlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="42" height="42" /></a>
+  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="Flask" width="42" height="42" /></a>
   <a href="https://flutter.dev" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="Flutter" width="42" height="42" /></a>
   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="42" height="42" /></a>
   <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="42" height="42" /></a>
@@ -35,15 +38,20 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| **[MarkItDown Converter](https://github.com/0xkahli)** | Convert documents (PDF, DOCX, PPTX…) to clean Markdown: web app, Telegram bot, desktop GUI, Android app in progress | Python, Flask, Kivy, Render |
+| **MarkItDown Web** | Upload a file, get clean Markdown back, with a dark code-editor UI, drag-and-drop and live preview | Python, Flask, Render |
+| **MarkItDown Telegram Bot** | Send a document to the bot and receive the converted `.md` file | Python, Telegram Bot API, Render |
+| **MarkItDown for Windows** | Drag-and-drop desktop converter packaged as a standalone `.exe` with high-DPI support | Python, PyInstaller |
+| **MarkItDown Android** *(in progress)* | Native Android app that converts files on-device, with no server needed | Kotlin, Jetpack Compose, Chaquopy |
+| **Music Library Tools** | Scripts to bulk-embed LRC lyrics into FLAC/M4A files, clean timestamps and convert FLAC to ALAC for iTunes | Python, mutagen |
 
-> 💡 Replace the link above with the exact repo URL and add your other projects as new rows.
+> 💡 Link each project to its repo, e.g. `**[MarkItDown Web](https://github.com/0xkahli/your-repo)**`.
 
 ## 🌱 What I'm up to
 
-- 🔨 **Building:** the MarkItDown converter, now heading to a native Android app
-- 📱 **Exploring:** cross-platform mobile apps with Flutter
-- 🔌 **Tinkering:** with Arduino and embedded projects
+- 🔨 **Building:** a native Android version of MarkItDown with Kotlin and Jetpack Compose
+- 🐍 **Embedding:** Python on-device with Chaquopy so conversions run offline
+- 🎵 **Automating:** my music library with Python and `mutagen`
+- 🔌 **Tinkering:** with Arduino and Flutter on the side
 - 🎯 **Goal:** ship small, useful tools and keep them open source
 
 <p align="center">
