@@ -14,7 +14,7 @@
 ## 👨‍💻 About me
 
 - 🎓 Engineering student at **INSAT**, Tunisia 🇹🇳
-- 🔭 Building web, mobile and desktop tools with **Python**, **TypeScript**, **Swift** and **Rust**
+- 🔭 Building web, mobile and desktop tools with **Python**, **TypeScript**, **Swift**, **C#** and **Rust**
 - ⚡ I like fast, native software with no unnecessary overhead
 - 🐧 Daily Linux user, always tinkering with my setup
 - 📫 Reach me on [LinkedIn](https://linkedin.com/in/kahli-mohamed-nour)
@@ -29,6 +29,7 @@
   <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="42" height="42" /></a>
   <a href="https://www.swift.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="Swift" width="42" height="42" /></a>
   <a href="https://kotlinlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="42" height="42" /></a>
+  <a href="https://learn.microsoft.com/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="42" height="42" /></a>
   <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="Flask" width="42" height="42" /></a>
   <a href="https://supabase.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" width="42" height="42" /></a>
   <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="42" height="42" /></a>
@@ -53,6 +54,14 @@ A lightning-fast, native Windows desktop client for Google Gemini, built in 100%
 - 🔒 Persistent sessions via Google OAuth2 PKCE and Windows Credential Manager
 - 🎨 GPU-accelerated dark UI built with `egui` / `eframe`, `tokio` and `reqwest`
 
+### ☁️ [PixelDrop](https://github.com/0xKahli/PixelDrop)
+Native Pixeldrain uploader for iPhone and Windows. Send photos, videos and files to your account with your API key.
+
+- 📥 **[Download for Windows](https://github.com/0xKahli/PixelDrop/releases/latest)** (portable, no installer)
+- **iOS app:** Swift, SwiftUI for iOS 26 with the **Liquid Glass** design, PhotosUI, Keychain
+- **Windows app:** C#, WinUI 3 on .NET 10 with Acrylic/Mica, drag & drop, Ctrl+V screenshots and Explorer "Send to"
+- 🔗 Upload progress, link auto-copied when done, albums for sharing many files at once
+
 ### 📝 MarkItDown
 A file-to-Markdown converter built on Microsoft's `markitdown` library, available as a web app, a Telegram bot, a Windows app and a native Android app *(in progress)*.
 
@@ -63,6 +72,7 @@ A file-to-Markdown converter built on Microsoft's `markitdown` library, availabl
 
 - 🌾 Growing **Sienna**, my personal photo archive, across web and iOS
 - 🦀 Polishing **gemini-rust**, a native Gemini client for Windows
+- ☁️ Shipping **PixelDrop**, a native Pixeldrain uploader for iPhone and Windows
 - 📱 Building the native Android version of **MarkItDown**
 - 🎯 **Goal:** ship small, useful tools and keep them open source
 
