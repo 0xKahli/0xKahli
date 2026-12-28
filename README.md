@@ -18,7 +18,7 @@
 - ⚡ I like fast, native software with no unnecessary overhead
 - 🐧 Daily Linux user, always tinkering with my setup
 - 📫 Reach me on [LinkedIn](https://linkedin.com/in/kahli-mohamed-nour)
-- For donations [Here](https://ba9chich.com/dashboard/kahli)
+- For donations [Here](https://ba9chich.com/en/kahli)
 
 ## 🧰 Languages & Tools
 
